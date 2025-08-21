@@ -1,0 +1,5 @@
+../source/IO_EXPANDER_TCA9535.cpp:39:6:void init_IO_TCA9535()	8	static
+../source/IO_EXPANDER_TCA9535.cpp:61:10:uint32_t IO_TCA9535_datawrite(uint16_t, uint32_t, uint16_t)	40	static
+../source/IO_EXPANDER_TCA9535.cpp:168:10:uint32_t IO_TCA9535_dataread(uint16_t, uint16_t)	40	static
+../source/IO_EXPANDER_TCA9535.cpp:293:6:void CONFIG_TCA9535()	16	static
+../source/IO_EXPANDER_TCA9535.cpp:303:6:void READ_TCA9535(uint8_t*)	24	static

@@ -1,0 +1,4 @@
+../source/power_functions.cpp:27:6:void power_status()	8	static
+../source/power_functions.cpp:72:6:void off_full_screen()	8	static
+../source/power_functions.cpp:151:6:void akas_intro()	8	static
+../source/power_functions.cpp:185:6:void reset_variable()	4	static

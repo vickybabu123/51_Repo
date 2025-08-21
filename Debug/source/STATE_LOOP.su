@@ -1,0 +1,10 @@
+../source/Inflation.h:56:5:TimeParts::TimeParts(long int)	16	static
+c:\nxp\mcuxpressoide_11.8.0_1165\ide\plugins\com.nxp.mcuxpresso.tools.win32_11.8.0.202306131047\tools\arm-none-eabi\include\c++\12.2.1\arm-none-eabi\thumb\v8-m.main+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	16	static
+../source/STATE_LOOP.cpp:72:1:homemanager::homemanager()	16	static
+../source/STATE_LOOP.cpp:91:6:void homemanager::home_settings()	24	static
+../source/STATE_LOOP.cpp:139:6:void homemanager::initialization()	40	static
+../source/STATE_LOOP.cpp:220:6:void homemanager::handlekeys()	64	static
+../source/STATE_LOOP.cpp:564:6:void off_design_screen()	16	static
+../source/STATE_LOOP.cpp:614:6:void power_off_screen()	16	static
+../source/STATE_LOOP.cpp:648:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../source/STATE_LOOP.cpp:648:1:cpp)	8	static

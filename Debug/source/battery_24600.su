@@ -1,0 +1,15 @@
+c:\nxp\mcuxpressoide_11.8.0_1165\ide\plugins\com.nxp.mcuxpresso.tools.win32_11.8.0.202306131047\tools\arm-none-eabi\include\c++\12.2.1\arm-none-eabi\thumb\v8-m.main+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	16	static
+../source/battery_24600.h:47:7:battery::battery()	16	static
+../source/battery_24600.h:22:8:ADC_sampling::ADC_sampling()	16	static
+../source/battery_24600.cpp:22:6:void battery::initialization()	16	static
+../source/battery_24600.cpp:43:6:void battery::updatePowerSource()	16	static
+../source/battery_24600.cpp:86:10:uint16_t ADC_sampling::ADC_bat_status(uint16_t, uint16_t, uint8_t)	24	static
+../source/battery_24600.cpp:143:9:uint8_t battery::checkError()	24	static
+../source/battery_24600.cpp:189:6:void battery::updateStatus()	32	static
+../source/battery_24600.cpp:315:23:battery::showBatteryLevel(uint8_t)::<lambda()>	16	static
+../source/battery_24600.cpp:310:6:void battery::showBatteryLevel(uint8_t)	24	static
+../source/battery_24600.cpp:359:23:battery::showChargingAnimation(uint8_t)::<lambda()>	16	static
+../source/battery_24600.cpp:353:6:void battery::showChargingAnimation(uint8_t)	24	static
+../source/battery_24600.cpp:379:10:uint16_t battery::smooth_percentage(float)	16	static
+../source/battery_24600.cpp:383:3:void __static_initialization_and_destruction_0(int, int)	16	static
+../source/battery_24600.cpp:383:3:cpp)	8	static

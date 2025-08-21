@@ -1,0 +1,18 @@
+../source/menu_settings.h:38:2:Menu_Setting::Menu_Setting()	16	static
+../source/menu_settings.cpp:19:6:void Menu_Setting::func()	88	static
+../source/menu_settings.cpp:56:6:void Menu_Setting::initialization()	16	static
+../source/menu_settings.cpp:66:6:void Menu_Setting::handle_keys()	16	static
+../source/menu_settings.cpp:264:6:void Menu_Setting::default_gram_disp()	16	static
+../source/menu_settings.cpp:325:6:void Menu_Setting::single_garment_mode()	16	static
+../source/menu_settings.cpp:359:6:void Menu_Setting::intervel_time()	16	static
+../source/menu_settings.cpp:383:6:void Menu_Setting::battery_indication()	16	static
+../source/menu_settings.cpp:419:6:void Menu_Setting::defult_time_disp()	16	static
+../source/menu_settings.cpp:477:6:void Menu_Setting::charging_mode_disp()	16	static
+../source/menu_settings.cpp:509:6:void Menu_Setting::dafult_therapytime_disp()	24	static
+../source/menu_settings.cpp:594:6:void Menu_Setting::standbymode_display()	24	static
+../source/menu_settings.cpp:652:6:void Menu_Setting::nibp_Disp()	16	static
+../source/menu_settings.cpp:691:6:void Menu_Setting::update_selection()	16	static
+../source/menu_settings.cpp:704:6:void Menu_Setting::loadFromEEPROM()	16	static
+../source/menu_settings.cpp:717:6:void Menu_Setting::def_ThrepyHandle_keys()	24	static
+../source/menu_settings.cpp:832:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../source/menu_settings.cpp:832:1:cpp)	8	static

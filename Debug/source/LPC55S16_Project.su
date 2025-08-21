@@ -1,0 +1,8 @@
+D:\ArulArasan\PRODUCT\DVT\WORKOUTS\2025\AUGUST 2025\19-08-2025\ver 0.55\DVT C++ SUCCESS stage-4\drivers/fsl_power.h:385:20:void POWER_DisablePD(pd_bit_t)	16	static
+c:\nxp\mcuxpressoide_11.8.0_1165\ide\plugins\com.nxp.mcuxpresso.tools.win32_11.8.0.202306131047\tools\arm-none-eabi\include\c++\12.2.1\arm-none-eabi\thumb\v8-m.main+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	16	static
+../source/LPC55S16_Project.cpp:124:10:uint16_t adcToVoltage(uint16_t)	24	static
+../source/LPC55S16_Project.cpp:133:5:int main()	24	static
+../source/LPC55S16_Project.cpp:307:6:void delay()	16	static
+../source/LPC55S16_Project.cpp:316:6:void delay2()	16	static
+../source/LPC55S16_Project.cpp:323:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../source/LPC55S16_Project.cpp:323:1:cpp)	8	static
